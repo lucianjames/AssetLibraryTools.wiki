@@ -45,3 +45,7 @@ Skips files which are already present in the selected save location
 * gnome-terminal
  
 Chooses which terminal to use to execute the python file ALT_CC0AssetDownloader.py
+
+##
+### Run script:
+This button starts the function OT_AssetDownloaderOperator.execute()
