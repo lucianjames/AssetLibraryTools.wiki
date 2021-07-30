@@ -1,4 +1,5 @@
 # Asset browser operations
+The functions in the asset browser operations box speed up the process of marking and unmarking objects/materials/etc as assets
 
 ## Batch mark/unmark assets:
 
