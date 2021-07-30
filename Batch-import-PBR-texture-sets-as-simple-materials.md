@@ -1,14 +1,18 @@
-# Import directory:
+# Batch import PBR texture sets as simple materials
+
+### Import directory:
 The import directory is where texture sets are imported from.
 
 The structure of files needs to be laid out like this:
 
 `selected_import_directory/material_name/material_textures.png`
 
-# Import PBR textures
+## Import options:
+
+### Import PBR textures
 Pressing this button will start the process of batch importing textures as materials
 
-# Material settings:
+### Material settings:
 
 * Use fake user
   * Adds a fake user to every imported material, fake users prevent blender from removing that data from the blend file when the file is closed.
@@ -17,7 +21,7 @@ Pressing this button will start the process of batch importing textures as mater
   * Enables geometry displacement via the displacement node on every imported material
 
 
-# Import the following textures into materials (if found):
+### Import the following textures into materials (if found):
 
 
 * Import diffuse
