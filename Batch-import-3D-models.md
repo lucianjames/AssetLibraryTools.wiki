@@ -1,8 +1,11 @@
 # Batch import 3D models
 
-### Import directory:
+## Import directory:
 The import directory is where 3D models are imported from.
 **Sub-folders are checked recursively**
+
+## Import models:
+This button starts the function OT_ImportModels.execute()
 
 ## Import options:
 
