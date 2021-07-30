@@ -1,13 +1,14 @@
 # Batch import PBR texture sets as simple materials
+The batch PBR texture importer is a really fast way of setting up an incredibly large amount of materials very quickly, with control over what textures are imported and what settings to apply to imported materials
 
-## Import directory:
+### Import directory:
 The import directory is where texture sets are imported from.
 
 The structure of files needs to be laid out like this:
 
 `selected_import_directory/material_name/material_textures.png`
 
-## Import PBR textures:
+### Import PBR textures:
 This button starts the function OT_ImportPbrTextureSets.execute()
 
 ## Import options:
