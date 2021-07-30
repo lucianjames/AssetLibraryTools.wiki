@@ -1,4 +1,6 @@
 # Utilities
+These simple functions can be helpful occasionally
+
 * Delete all materials
 * Delete all objects
 * Delete all meshes
